@@ -1,0 +1,33 @@
+{
+ "n": 4819,
+ "name": "Fabrics & Fibres Curator",
+ "function": "fabrics & fibres curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ff9770",
+ "layout": "loom",
+ "port": 48190,
+ "defaults": [
+  36.0,
+  9.0,
+  2.0,
+  9.0
+ ],
+ "result": [
+  27.0,
+  3.0,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fabrics and swatches)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 34 h72 M24 54 h72 M24 74 h72 M24 94 h72\" stroke=\"#ff9770\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M40 24 v80 M60 24 v80 M80 24 v80\" stroke=\"#ff9770\" stroke-width=\"4\" opacity=\"0.55\"/></svg>"
+}
